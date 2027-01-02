@@ -35,7 +35,7 @@
   <a href="https://atomgit.com/iaoexl/rhel-certification-path.git" target="_blank" rel="noopener">&nbsp;AtomGit
   </a>
   &nbsp;&nbsp;
-  <a href="https://cnb.cool/iaoexl/rhel-certification-path.git" target="_blank" rel="noopener">
+  <a href="https://cnb.cool/iaoexl/library/rhel-certification-path.git" target="_blank" rel="noopener">
     <img src="images/204dc4444f152572ee9977c2ee15b1e4.png" width="18" height="18" alt="腾讯云 CNB">&nbsp;腾讯云 CNB
   </a>
   &nbsp;&nbsp;
